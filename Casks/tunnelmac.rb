@@ -1,9 +1,9 @@
 cask "tunnelmac" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.3.2"
-  sha256 arm:   "df1fcad4c8282d3af2f4b6fb1bbe6d3aa2ab9e667c5bd7d40fa898964cb51147",
-         intel: "b0f49ff567b4c0584ceb7eaf8dca487a16f10358050d20c3e0b775a938548cdf"
+  version "1.3.3"
+  sha256 arm:   "72311ae476b5d9aa74dda96d5261774f3662ce176804ff97210ef76532e8d5df",
+         intel: "f7bb566ac64ef352b23217273ad2b9caded85d78dbef5441728390271dc10142"
 
   url "https://github.com/luizmz94/tunnelmac/releases/download/v#{version}/TunnelMac-#{version}-#{arch}.zip"
   name "TunnelMac"
